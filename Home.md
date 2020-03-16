@@ -284,7 +284,7 @@ const logCustomer = (customer) => {
 ```
 
 # Youtube Video
-[![Video Demonstration](https://img.youtube.com/vi/zwrk5YsJOUk/0.jpg)](https://www.youtube.com/watch?v=zwrk5YsJOUk)
+[![Video Demonstration](https://img.youtube.com/vi/-HSAdkD1vgE/0.jpg)](https://www.youtube.com/watch?v=-HSAdkD1vgE)
 
 # Configuration
 This lab does not require any configurations.
